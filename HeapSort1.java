@@ -91,7 +91,7 @@ public class HeapSort1 {
 
     public static void heapSort(int[] arr, int n) {
 
-        buildHeapify(arr, n);
+        buildHeapify(arr, n); // calling buildheapify method to build heap
 
         for (int i = n - 1; i > 0; i--) {
             int temp = arr[0];
